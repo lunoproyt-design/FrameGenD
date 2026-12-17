@@ -1,0 +1,3 @@
+<resources>
+    <string name="a11y_desc">Solo se usa para crear una ventana overlay de confianza que deja pasar los toques al juego. No lee contenido de pantalla.</string>
+</resources>
